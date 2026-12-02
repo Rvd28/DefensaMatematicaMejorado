@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defensa Matemática - Avance</title>
+  <style>
+    /* Quitamos márgenes y centramos el lienzo en la pantalla con fondo oscuro */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #05050f;
+    }
+
+    /* Borde retro y renderizado "pixelado" para el lienzo */
+    canvas {
+      border: 4px solid #3a3a6a;
+      image-rendering: pixelated;
+      background-color: #000000;
+    }
+  </style>
+</head>
+<body>
+  <!-- Lienzo donde se dibuja todo el juego (800 x 600 píxeles) -->
+  <canvas id="lienzo" width="800" height="600"></canvas>
+
+  <!-- Toda la lógica del juego está en este archivo -->
+  <script src="juego.js"></script>
+</body>
+</html>
